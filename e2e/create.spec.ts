@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('has create title', async ({ page }) => {
   await page.goto('http://localhost:3000/create');
 
-  await expect(page.getByRole('heading', { name: 'Create New Idea' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Create New Entry' })).toBeVisible();
 });
 
 test("create new entry", async ({ page, browserName }) => {

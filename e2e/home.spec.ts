@@ -17,7 +17,7 @@ test('knowledge list heading and link', async ({ page }) => {
 test('knowledge create page', async ({ page }) => {
   await page.goto('http://localhost:3000');
 
-  await page.getByRole('link', { name: 'Add Idea' }).click();
+  await page.getByRole('link', { name: 'Add Entry' }).click();
 
-  await expect(page.getByRole('heading', { name: 'Create New Idea' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Create New Entry' })).toBeVisible();
 });
